@@ -1,0 +1,32 @@
+[
+  {
+    "Id": "MLA123456789",
+    "Title": "iPhone 13 128GB Azul Medianoche",
+    "Price": 899999,
+    "OriginalPrice": 999999,
+    "Condition": "new",
+    "Stock": 15,
+    "FreeShipping": true,
+    "Description": "iPhone 13 con sistema de cámaras avanzado, chip A15 Bionic, autonomía de batería que dura todo el día y resistencia al agua IP68.",
+    "Images": [
+      "https://example.com/iphone13-1.jpg",
+      "https://example.com/iphone13-2.jpg",
+      "https://example.com/iphone13-3.jpg"
+    ],
+    "SellerId": "SELLER123",
+    "CategoryId": "MLA1051",
+    "Details": {
+      "Brand": "Apple",
+      "Model": "iPhone 13",
+      "Warranty": "12 meses",
+      "Specifications": {
+        "Pantalla": "Super Retina XDR de 6.1 pulgadas",
+        "Memoria": "128GB",
+        "Cámara principal": "Sistema de doble cámara de 12MP",
+        "Sistema operativo": "iOS 15"
+      }
+    },
+    "CreatedAt": "2024-01-15T10:30:00Z",
+    "UpdatedAt": "2024-03-20T14:25:00Z"
+  }
+]

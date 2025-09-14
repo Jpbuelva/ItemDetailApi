@@ -1,0 +1,17 @@
+[
+  {
+    "Id": "SELLER123",
+    "Name": "TecnoStore Oficial",
+    "Reputation": 4.8,
+    "Sales": 12500,
+    "Logo": "https://example.com/technostore-logo.jpg",
+    "Premium": true,
+    "Location": {
+      "City": "Buenos Aires",
+      "State": "CABA",
+      "Country": "Argentina"
+    },
+    "CreatedAt": "2020-05-10T08:00:00Z",
+    "UpdatedAt": "2024-03-15T16:30:00Z"
+  }
+]
